@@ -85,4 +85,7 @@ Programs also need the ocl-icd loader (`ocl-icd-libopencl1`) and access to
 ## License
 
 MIT, see [LICENSE](LICENSE). The Mali driver itself is proprietary and is
-not part of this repository.
+not part of this repository. The shim only loads it at run time from the
+phone's vendor partition. [libhybris](https://github.com/libhybris/libhybris)
+(Apache-2.0) is used at run time through `libhybris-common` and is not
+included either.
